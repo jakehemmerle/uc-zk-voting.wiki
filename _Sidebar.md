@@ -6,6 +6,6 @@
 5. [Self-Assessment Essays](https://github.com/jakehemmerle/pallet-quadratic-funding/wiki/Self-Assessment-Essays)
 6. [Professional Biographies](https://github.com/jakehemmerle/pallet-quadratic-funding/wiki/Professional-Biographies)
 7. [Budget](https://github.com/jakehemmerle/pallet-quadratic-funding/wiki/Budget)
-8. [Appendix]()
+8. [Appendix](https://github.com/jakehemmerle/pallet-quadratic-funding/wiki/Appendix)
 
 
