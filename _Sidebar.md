@@ -5,7 +5,7 @@
 4. [PowerPoint Presentation](https://mailuc-my.sharepoint.com/:v:/g/personal/meyer2tt_mail_uc_edu/EWRzLX7XCdxOtW2Jzew2kWgBicCeiNBhkAFV3Psiif1EQA?e=xS5OaG)
 5. [Self-Assessment Essays](https://github.com/jakehemmerle/pallet-quadratic-funding/wiki/Self-Assessment-Essays)
 6. [Professional Biographies](https://github.com/jakehemmerle/pallet-quadratic-funding/wiki/Professional-Biographies)
-7. [Budget]()
+7. [Budget](https://github.com/jakehemmerle/pallet-quadratic-funding/wiki/Budget)
 8. [Appendix]()
 
 
