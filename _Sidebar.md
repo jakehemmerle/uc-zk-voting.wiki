@@ -1,4 +1,4 @@
-# [Table of Contents](https://github.com/jakehemmerle/pallet-quadratic-funding/wiki/Table-of-Contents)
+# Table of Contents
 1. [Project Description](https://github.com/jakehemmerle/pallet-quadratic-funding/wiki/Project-Description)
 2. [User Stories and Design Diagrams]()
 3. [Project Tasks and Timeline]()
