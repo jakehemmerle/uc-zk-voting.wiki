@@ -3,7 +3,7 @@
 2. [User Stories and Design Diagrams](https://github.com/jakehemmerle/pallet-quadratic-funding/wiki/User-Stories-and-Design-Diagrams)
 3. [Project Tasks and Timeline](https://github.com/jakehemmerle/pallet-quadratic-funding/wiki/Project-Tasks-and-Timeline)
 4. [PowerPoint Presentation](https://mailuc-my.sharepoint.com/:v:/g/personal/meyer2tt_mail_uc_edu/EWRzLX7XCdxOtW2Jzew2kWgBicCeiNBhkAFV3Psiif1EQA?e=xS5OaG)
-5. [Self-Assessment Essays]()
+5. [Self-Assessment Essays](https://github.com/jakehemmerle/pallet-quadratic-funding/wiki/Self-Assessment-Essays)
 6. [Professional Biographies]()
 7. [Budget]()
 8. [Appendix]()
