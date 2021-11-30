@@ -5,3 +5,10 @@
 
 ## Design Diagrams
 ![Diagrams](https://github.com/jakehemmerle/pallet-quadratic-funding/blob/master/design_diagrams/diagrams.jpg)
+
+### Diagram 0
+This is a very basic outline of how quadratic funding works. As input we take a pool of funds, votes from the users, and "QF parameters" that are needed to properly disperse funds. As an action we take these inputs and calculate how funds should be distributed. Finally, money is allocated based on said calculations.
+
+### Diagram 1
+
+### Diagram 2
