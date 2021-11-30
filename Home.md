@@ -7,3 +7,4 @@
 Jintai Ding
 
 ## Project Abstract
+Create a set of Substrate pallets implementing Quadratic Funding, while providing Anti-Collusion and Sybil-Resistance.​
