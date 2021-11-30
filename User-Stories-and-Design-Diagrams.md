@@ -10,5 +10,7 @@
 This is a very basic outline of how quadratic funding works. As input we take a pool of funds, votes from the users, and "QF parameters" that are needed to properly disperse funds. As an action we take these inputs and calculate how funds should be distributed. Finally, money is allocated based on said calculations.
 
 ### Diagram 1
+Very similar to diagram 0. This time we show that voting is a process instead of just an input. The last two steps are the same as diagram 0.
 
 ### Diagram 2
+Much more detailed version of the quadratic funding process. 
