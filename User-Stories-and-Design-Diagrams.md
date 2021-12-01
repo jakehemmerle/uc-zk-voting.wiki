@@ -13,4 +13,4 @@ This is a very basic outline of how quadratic funding works. As input we take a 
 Very similar to diagram 0. This time we show that voting is a process instead of just an input. The last two steps are the same as diagram 0.
 
 ### Diagram 2
-Much more detailed version of the quadratic funding process. 
+Much more detailed version of the quadratic funding process. We show that the input parameters from before are similar except that "votes" have become "who is allowed to vote". These parameters originate from a "chain governance", this would be the organization that sets up the quadratic voting process and ultimately starts it too. 
