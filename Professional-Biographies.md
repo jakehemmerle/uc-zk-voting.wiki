@@ -1,4 +1,4 @@
-[Jake Hemmerle]()
+[Jake Hemmerle](https://github.com/jakehemmerle/pallet-quadratic-funding/blob/master/assignments/biographies/jake_hemmerle.md)
 
 [Trent Meyer](https://github.com/jakehemmerle/pallet-quadratic-funding/blob/master/assignments/biographies/trent.md)
 
