@@ -4,7 +4,7 @@
 3. [Brandon Spears](https://github.com/bsp3ars)
 
 ## Project Advisor
-Jintai Ding
+
 
 ## Project Abstract
 Create a set of Substrate pallets implementing Quadratic Funding, while providing Anti-Collusion and Sybil-Resistance.​
