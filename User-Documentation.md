@@ -5,7 +5,7 @@ Our codebase lives in a different repo. Within that codebase is everything you'l
 codebase: https://github.com/jakehemmerle/pallet-zk-voting
 
 # Preparation
-Install Rust onto your machine, follow the [rust setup instructions](https://github.com/jakehemmerle/pallet-zk-voting/blob/main/docs/rust-setup.md)
+Install Rust onto your machine, follow these [rust setup instructions](https://github.com/jakehemmerle/pallet-zk-voting/blob/main/docs/rust-setup.md)
 
 Clone the pallet-zk-voting repo
 
@@ -17,7 +17,7 @@ cargo run --release -- --dev --tmp
 # Run the UI
 [Trent can fill this out]
 
-# Begin the voting process
+# Begin the Voting Process
 
 # Vote
 
