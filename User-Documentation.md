@@ -13,7 +13,7 @@ Clone the pallet-zk-voting repo
 Build and start the blockchain by executing the following within the repo
 ```sh
 cargo run --release -- --dev --tmp
-
+```
 # Run the UI
 [Trent can fill this out]
 
@@ -22,6 +22,6 @@ cargo run --release -- --dev --tmp
 # Vote
 
 # View Results
-```
+
 
 
