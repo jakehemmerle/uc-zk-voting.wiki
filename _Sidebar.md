@@ -9,6 +9,8 @@
 8. [Budget](https://github.com/jakehemmerle/pallet-quadratic-funding/wiki/Budget)
 9. [Test Plan](https://github.com/jakehemmerle/uc-zk-voting/blob/master/assignments/test_plan.md)
 10. [EXPO Poster](https://github.com/jakehemmerle/uc-zk-voting/blob/master/poster.pdf)
-11. [Appendix](https://github.com/jakehemmerle/pallet-quadratic-funding/wiki/Appendix)
+11. [EXPO Slides](https://docs.google.com/presentation/d/1IYoBhVPyU_28V8jTVl39HHOZ4lD3XH4qfXOM-Rv3gSs/edit#slide=id.p)
+12. [EXPO Presentation](https://mailuc-my.sharepoint.com/personal/meyer2tt_mail_uc_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fmeyer2tt%5Fmail%5Fuc%5Fedu%2FDocuments%2F22Spring%2FDesign2%2Fcapstone%5Fdemo%5Ffinal%2Emp4&parent=%2Fpersonal%2Fmeyer2tt%5Fmail%5Fuc%5Fedu%2FDocuments%2F22Spring%2FDesign2&ga=1)
+13. [Appendix](https://github.com/jakehemmerle/pallet-quadratic-funding/wiki/Appendix)
 
 
