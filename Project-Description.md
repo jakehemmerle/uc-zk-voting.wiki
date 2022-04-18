@@ -7,3 +7,6 @@ Next, we would implement a mechanism for Sybil resistance, such that it is very 
 Next, we need to implement the quadratic funding algorithm (known more formally as the Constrained Liberal Radicalism, CLR, algorithm). This will compute which projects get how much money based on the number of votes and crowdfunded assets.​
 
 Finally, we will build a UI so that users can interact with an example.​
+
+# Results
+In the end, we were only able to implement the basic quadratic voting algorithm (Constrained liberal radicalism). The zero-knowledge and minimum anti-collusion infrastructure portions were not able to be completed. The UI we use through testing and during the EXPO presentation was the template UI provided by Substrate.
